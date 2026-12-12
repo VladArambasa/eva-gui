@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.zip
+restore.json
+css-backup-*
+*.log
+.DS_Store

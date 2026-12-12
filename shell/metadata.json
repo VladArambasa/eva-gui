@@ -1,0 +1,9 @@
+{
+  "uuid": "corvo@local.desktop",
+  "name": "Corvo",
+  "description": "CORVO complete desktop theme and live instrument monitor for GNOME 46.",
+  "shell-version": [
+    "46"
+  ],
+  "version": 8
+}

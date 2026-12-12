@@ -1,0 +1,19 @@
+[Icon Theme]
+Name=Corvo
+Comment=CORVO operations icon set
+Inherits=Yaru,Adwaita,hicolor
+Directories=scalable/places,scalable/apps
+
+[scalable/places]
+Size=48
+MinSize=16
+MaxSize=512
+Type=Scalable
+Context=Places
+
+[scalable/apps]
+Size=48
+MinSize=16
+MaxSize=512
+Type=Scalable
+Context=Applications

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Corvo
+Comment=Amber and black terminal UI
+[X-GNOME-Metatheme]
+GtkTheme=Corvo
+IconTheme=Corvo

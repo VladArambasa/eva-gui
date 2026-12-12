@@ -1,0 +1,76 @@
+/* CORVO // per-account GTK4 / libadwaita overrides */
+@define-color accent_color #ffad35;
+@define-color accent_bg_color #9a4a00;
+@define-color accent_fg_color #ffffff;
+@define-color window_bg_color #101112;
+@define-color window_fg_color #f1e7d6;
+@define-color view_bg_color #080b0c;
+@define-color view_fg_color #f1e7d6;
+@define-color headerbar_bg_color #08090a;
+@define-color headerbar_fg_color #ffb34a;
+@define-color headerbar_border_color #805018;
+@define-color headerbar_backdrop_color #151515;
+@define-color sidebar_bg_color #151615;
+@define-color sidebar_fg_color #f1e7d6;
+@define-color sidebar_backdrop_color #101112;
+@define-color card_bg_color #181a1b;
+@define-color card_fg_color #f1e7d6;
+@define-color popover_bg_color #151617;
+@define-color popover_fg_color #f1e7d6;
+@define-color dialog_bg_color #141515;
+@define-color dialog_fg_color #f1e7d6;
+@define-color destructive_bg_color #a42025;
+@define-color destructive_color #ff6262;
+@define-color success_color #74e6a1;
+@define-color warning_color #ffb34a;
+@define-color error_color #ff6262;
+window:not(.desktopwindow), dialog { background-color: #101112; color: #f1e7d6; }
+window.csd, window.csd decoration { border-radius: 0; }
+headerbar, .titlebar { background: #08090a; color: #ffb34a; border-bottom: 1px solid #ff9900; border-radius: 0; }
+headerbar:backdrop { color: #b7a386; border-bottom-color: #503411; }
+button, entry, spinbutton, dropdown, menubutton, searchentry, .card, .boxed-list, row, .navigation-sidebar, popover > contents { border-radius: 0; }
+button { color: #f1e7d6; }
+button:hover { background-color: #3a2814; }
+button:checked, button.suggested-action { background-color: #9a4a00; color: white; }
+button.destructive-action { background-color: #a42025; color: white; }
+entry, searchentry { background-color: #070a0b; color: #f1e7d6; border: 1px solid #805018; }
+entry:focus-within, searchentry:focus-within { border-color: #ffad35; }
+.sidebar, .navigation-sidebar, placessidebar { background-color: #141615; color: #f1e7d6; }
+.navigation-sidebar row:selected, placessidebar row:selected, row:selected, .view:selected, gridview > child:selected, listview > row:selected, text selection { background-color: #9a4a00; color: white; }
+.view, textview, columnview, gridview, listview { background-color: #080b0c; color: #f1e7d6; }
+.card, .boxed-list { background-color: #181a1b; border: 1px solid #47341d; }
+popover > contents { background-color: #151617; color: #f1e7d6; border: 1px solid #805018; }
+scrollbar slider { background-color: #805018; border-radius: 0; }
+progressbar progress, scale highlight { background-color: #ffad35; border-radius: 0; }
+separator { background-color: #47341d; }
+link, .link { color: #65d8d1; }
+
+/* Keep the desktop icon surface transparent, if enabled. */
+window.desktopwindow, .desktopwindow { background-color: transparent; background-image: none; box-shadow: none; }
+/* CORVO V5 / EVA application instrumentation */
+@define-color accent_color #ff9900;
+@define-color accent_bg_color #ff9900;
+@define-color accent_fg_color #000000;
+@define-color window_bg_color #080808;
+@define-color window_fg_color #e0e0e0;
+@define-color headerbar_bg_color #000000;
+@define-color headerbar_fg_color #ffb84c;
+@define-color sidebar_bg_color #0a0a0a;
+@define-color sidebar_fg_color #ffb84c;
+@define-color card_bg_color #101010;
+@define-color popover_bg_color #050505;
+headerbar, .titlebar {background-color:#000;color:#ffb84c;border-bottom:2px solid #ff9900;}
+button:not(.flat):not(.image-button), menubutton > button:not(.flat) {background-color:#111;color:#ffb84c;border:1px solid #805018;box-shadow:none;}
+button:hover, button:checked, button.suggested-action {background-color:#ff9900;color:#000;}
+button.destructive-action {background-color:#a42025;color:#fff;}
+button:disabled {color:#776b5b;}
+entry, searchentry {background-color:#050707;color:#00ffff;border-color:#805018;}
+entry:focus-within, searchentry:focus-within {border-color:#00ffff;}
+.navigation-sidebar, placessidebar, .sidebar {background-color:#0a0a0a;color:#ffb84c;}
+.navigation-sidebar row:selected, placessidebar row:selected, row:selected, gridview > child:selected, listview > row:selected, text selection {background-color:#ff9900;color:#000;}
+.card, .boxed-list {background-color:#101010;border:1px solid #805018;}
+popover > contents {background-color:#050505;border:1px solid #ff9900;color:#ffb84c;}
+check, radio, switch, switch slider, scale slider, progressbar trough, progressbar progress, scrollbar slider, .tab, .toolbar, .osd {border-radius:0;}
+check:checked, radio:checked, switch:checked {background-color:#ff9900;color:#000;}
+progressbar progress, scale highlight {background-color:#00dcca;}
+window.desktopwindow, .desktopwindow {background-color:transparent;background-image:none;box-shadow:none;}

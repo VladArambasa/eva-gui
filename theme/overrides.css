@@ -1,0 +1,58 @@
+@define-color theme_selected_bg_color #a34f00;
+@define-color theme_selected_fg_color #ffffff;
+@define-color accent_color #ffb84c;
+@define-color accent_bg_color #a34f00;
+@define-color accent_fg_color #ffffff;
+@define-color theme_bg_color #101010;
+@define-color theme_fg_color #f5f3f0;
+@define-color theme_base_color #080808;
+@define-color theme_text_color #f5f3f0;
+@define-color borders #805015;
+window:not(.desktopwindow), dialog { color: #f5f3f0; background-color: #101010; }
+headerbar, .titlebar { background-image: none; background-color: #080808; color: #f5f3f0; border-bottom: 1px solid #ff9900; border-radius: 0; box-shadow: none; }
+headerbar button, button { background-image: none; border-radius: 0; }
+button:not(:disabled):hover { border-color: #ff9900; }
+button.suggested-action { background-color: #a34f00; color: #fff; border-color: #ff9900; }
+entry, spinbutton, combobox button { border-radius: 0; }
+entry:focus { border-color: #ff9900; box-shadow: inset 0 0 0 1px #ff9900; }
+.view:selected, row:selected, treeview:selected, textview text selection { background-color: #a34f00; color: #fff; }
+sidebar, .sidebar { background-color: #101010; }
+menu, popover.background { border: 1px solid #805015; border-radius: 0; }
+scrollbar slider { background-color: #805015; border-radius: 0; }
+progressbar progress, scale highlight { background-color: #ff9900; }
+/* Emergency / destructive actions remain red. */
+button.destructive-action { background-color: #9c1519; color: #fff; border-color: #ff3038; }
+headerbar button:checked, button:checked { border-color: #ff9900; }
+link, .link { color: #63dce2; }
+/* System-wide GTK3 controls */
+window.csd decoration { border-radius: 0; }
+.view, textview, treeview { background-color: #080b0c; color: #f1e7d6; }
+placessidebar, .navigation-sidebar { background-color: #141615; color: #f1e7d6; }
+button, entry, spinbutton, notebook tab, toolbar, switch { border-radius: 0; }
+button:checked { background-color: #9a4a00; color: white; }
+menu, popover.background, .linked { color: #f1e7d6; }
+menuitem:hover { background-color: #392000; color: #fff; }
+separator { background-color: #47341d; }
+
+/* Keep the desktop icon surface transparent, if enabled. */
+window.desktopwindow, .desktopwindow { background-color: transparent; background-image: none; box-shadow: none; }
+/* EVA control surfaces; no global window opacity changes. */
+@define-color theme_selected_bg_color #ff9900;
+@define-color theme_selected_fg_color #000000;
+headerbar, .titlebar {background-color:#000; color:#ffb84c; border-bottom:2px solid #ff9900;}
+headerbar button, toolbar button, button {background-image:none; background-color:#101010; color:#ffb84c; border-color:#855018; box-shadow:none; border-radius:0;}
+button:hover, button:checked, button.suggested-action {background-color:#ff9900; color:#000; border-color:#ff9900;}
+button:disabled {color:#766b5b; background-color:#161616; border-color:#43382c;}
+button.destructive-action {background-color:#8b1016; color:#fff; border-color:#ff3038;}
+entry, spinbutton, combobox {background-color:#050505;color:#00ffff;border-color:#805018;}
+entry:focus {border-color:#00ffff;}
+menu, popover.background, .menu {background-color:#050505;color:#ffb84c;border:1px solid #ff9900;}
+menuitem:hover, row:selected, .view:selected, treeview:selected, textview text selection {background-color:#ff9900;color:#000;}
+placessidebar, .navigation-sidebar, sidebar {background-color:#0a0a0a;color:#ffb84c;}
+notebook header, toolbar, actionbar, statusbar {background-color:#0a0a0a;color:#ffb84c;}
+notebook tab:checked {border-bottom:2px solid #ff9900;color:#ff9900;}
+check, radio, switch, switch slider, scale slider, progressbar trough, progressbar progress, scrollbar slider {border-radius:0;}
+check:checked, radio:checked, switch:checked {background-color:#ff9900;color:#000;}
+progressbar progress, scale highlight {background-color:#00dcca;}
+.view, textview, treeview {background-color:#050707;color:#e0e0e0;}
+window.desktopwindow, .desktopwindow {background-color:transparent;background-image:none;box-shadow:none;}

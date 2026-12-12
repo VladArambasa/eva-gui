@@ -1,0 +1,92 @@
+#panel.corvo-panel { background-color: #080808; border-bottom: 1px solid #ff9900; color: #f5f3f0; }
+#panel.corvo-panel .panel-button { color: #f5f3f0; font-weight: bold; border-radius: 0; }
+#panel.corvo-panel .panel-button:hover, #panel.corvo-panel .panel-button:active, #panel.corvo-panel .panel-button:checked { background-color: #392000; color: #ffb84c; }
+#panel.corvo-panel .corvo-indicator { background-color: #000; border-left: 1px solid #805015; border-right: 1px solid #805015; padding: 0 8px; }
+.corvo-clock { spacing: 1px; }
+.corvo-digit { width: 13px; height: 22px; }
+.corvo-colon { width: 6px; height: 22px; }
+#dashtodockContainer .dash-background, #dash .dash-background { background-color: rgba(8,8,8,0.96); border: 1px solid #805015; border-radius: 0; }
+#dash .app-well-app:hover .overview-icon, #dashtodockContainer .app-well-app:hover .overview-icon { background-color: #392000; }
+/* These shell rules are active only while this account enables the extension. */
+.popup-menu-content { background-color: #101010; border: 1px solid #805015; border-radius: 0; color: #f5f3f0; }
+.popup-menu-item { border-radius: 0; }
+.popup-menu-item:selected, .popup-menu-item:focus { background-color: #392000; color: #fff; }
+.quick-toggle, .quick-menu-toggle, .quick-slider { border-radius: 0; }
+.quick-toggle:checked, .quick-menu-toggle:checked { background-color: #a34f00; color: #fff; }
+.search-entry { border-radius: 0; border: 1px solid #805015; background-color: #101010; color: #f5f3f0; }
+.search-entry:focus { border-color: #ff9900; }
+.message { border-radius: 0; }
+#panel.corvo-panel .corvo-brand { color: #ff9900; font-family: monospace; font-weight: bold; padding: 0 10px; border-right: 1px solid #805015; }
+#panel.corvo-panel .corvo-indicator { border-left: 2px solid #ff3038; border-right: 2px solid #ff3038; }
+/* Overview, application grid, workspace switcher, notifications and system OSD */
+.overview-icon, .app-folder, .app-folder-dialog, .workspace-thumbnail, .workspace-thumbnail-indicator, .window-caption, .osd-window, .switcher-list, .switcher-list .item-box, .notification-banner, .message-list, .calendar, .datemenu-today-button, .modal-dialog, .dialog, .run-dialog-entry { border-radius: 0; }
+.app-folder-dialog, .osd-window, .switcher-list, .notification-banner, .modal-dialog { background-color: #0c0f10; color: #f1e7d6; border: 1px solid #805018; }
+.app-well-app:hover .overview-icon, .app-well-app:focus .overview-icon, .switcher-list .item-box:selected, .switcher-list .item-box:hover { background-color: #392000; color: #ffb34a; }
+.workspace-thumbnail-indicator { border: 2px solid #ff9900; }
+.calendar-day-base:selected, .calendar-day-base:hover, .calendar-today { background-color: #9a4a00; color: white; }
+.message-list .message, .notification-banner .message { background-color: #151617; color: #f1e7d6; }
+.quick-settings, .quick-toggle-menu, .background-menu { background-color: #101112; color: #f1e7d6; border-radius: 0; }
+.quick-toggle:hover, .quick-menu-toggle:hover, .icon-button:hover { background-color: #392000; }
+.slider { -barlevel-active-background-color: #ff9900; -barlevel-background-color: #46341e; }
+.corvo-launcher { color: #ffad35; font-weight: bold; font-family: monospace; padding: 0 12px; border-right: 1px solid #805018; }
+.corvo-menu-heading { color: #ffad35; font-family: monospace; font-weight: bold; }
+.corvo-telemetry { color: #73e5a0; font-family: monospace; padding: 4px 12px; }
+/* Desktop instrumentation; lives below normal application windows. */
+.corvo-hud { background-color: rgba(5,8,8,0.97); border: 1px solid #a45b11; border-top: 4px solid #ff9a19; padding: 14px; spacing: 5px; font-family: monospace; color: #e6ddd0; }
+.corvo-hud-title { color:#ffac33; font-size: 19px; font-weight:bold; padding:0 0 7px; border-bottom:1px solid #805018; }
+.corvo-hud-heading { color:#ffac33; background-color:#291b0c; border-left:3px solid #ff9a19; padding:5px 7px; font-size:12px; font-weight:bold; }
+.corvo-hud-small { font-size:11px; color:#d5bb94; font-weight:bold; }
+.corvo-hud-sub { font-size:11px; color:#b6b9b1; padding-bottom:3px; }
+.corvo-hud-digits { spacing:2px; padding:3px 4px; background-color:#000; border:1px solid #622b24; }
+.corvo-hud-dash { color:#ad3b32; font-weight:bold; font-size:22px; }
+.corvo-hud-meter-row { spacing:6px; }
+.corvo-hud-value { font-size:12px; color:#f5e5c7; font-weight:bold; }
+.corvo-hud-bar { spacing:2px; padding:2px; border:1px solid #473a26; }
+.corvo-hud-segment { background-color:#202321; }
+.corvo-hud-power { background-color:#eaaa39; }
+.corvo-hud-cpu { background-color:#f1a33a; }
+.corvo-hud-ram { background-color:#72d894; }
+.corvo-hud-disk { background-color:#59cdd5; }
+.corvo-hud-alarm { background-color:#fa3838; }
+.corvo-hud-net { font-size:12px; font-weight:bold; color:#66dbe0; }
+/* CORVO V6 / live system-load instrument traces */
+.corvo-hud {background-color:#000; border:1px solid #ff9900; border-top:4px solid #ff9900; padding:12px; spacing:5px;}
+.corvo-hud-title {color:#ff9900; font-size:22px; font-weight:bold;}
+.corvo-hud-heading {background-color:#ff9900; color:#000; border-left:0; font-weight:bold;}
+.corvo-hud-small {color:#ffac33;}
+.corvo-hud-sub {color:#e0e0e0;}
+.corvo-hud-value {color:#00ffff;}
+.corvo-hud-digits {border:1px solid #ff3038;}
+.corvo-trace-container {spacing:4px;}
+.corvo-trace-axis {font-size:10px; color:#75be78; width:27px;}
+.corvo-trace {background-color:#000; border:1px solid #36773d;}
+.corvo-trace-caption {font-size:10px; color:#77c77f;}
+.corvo-trace-alarm {color:#ff4545;}
+
+/* V7: actor-based scope, explicit dimensions; grid does not depend on repaint. */
+.corvo-trace {background-color:#020906; border:0;}
+.corvo-trace-wait {font-family:monospace;font-size:10px;color:#8dbc8e;}
+
+/* Full-theme shell accents retained from V5. */
+#panel.corvo-panel { background-color: #080808; border-bottom: 1px solid #ff9900; color: #f5f3f0; }
+#panel.corvo-panel .panel-button { color: #f5f3f0; font-weight: bold; border-radius: 0; }
+#panel.corvo-panel .panel-button:hover, #panel.corvo-panel .panel-button:active, #panel.corvo-panel .panel-button:checked { background-color: #392000; color: #ffb84c; }
+#panel.corvo-panel .corvo-indicator { background-color: #000; border-left: 1px solid #805015; border-right: 1px solid #805015; padding: 0 8px; }
+#dash .app-well-app:hover .overview-icon, #dashtodockContainer .app-well-app:hover .overview-icon { background-color: #392000; }
+.popup-menu-item:selected, .popup-menu-item:focus { background-color: #392000; color: #fff; }
+.quick-toggle, .quick-menu-toggle, .quick-slider { border-radius: 0; }
+.quick-toggle:checked, .quick-menu-toggle:checked { background-color: #a34f00; color: #fff; }
+.search-entry { border-radius: 0; border: 1px solid #805015; background-color: #101010; color: #f5f3f0; }
+#panel.corvo-panel .corvo-brand { color: #ff9900; font-family: monospace; font-weight: bold; padding: 0 10px; border-right: 1px solid #805015; }
+#panel.corvo-panel .corvo-indicator { border-left: 2px solid #ff3038; border-right: 2px solid #ff3038; }
+#panel.corvo-panel { background-color:#000; border-bottom:2px solid #ff9900; color:#ffb84c; }
+#panel.corvo-panel .panel-button { color:#ffb84c; font-family:monospace; }
+.popup-menu-content,.quick-settings,.app-folder-dialog,.switcher-list,.modal-dialog,.osd-window {background-color:#060606;border:2px solid #ff9900;color:#ffbb55;border-radius:0;}
+.popup-menu-item:selected,.popup-menu-item:focus,.quick-toggle:hover,.switcher-list .item-box:selected {background-color:#ff9900;color:#000;}
+.quick-toggle,.quick-menu-toggle,.icon-button,.overview-icon,.workspace-thumbnail,.search-entry,.message,.calendar-day-base,.button {border-radius:0;}
+.quick-toggle:checked,.quick-menu-toggle:checked {background-color:#ff9900;color:#000;}
+.search-entry {border:1px solid #ff9900;color:#ffb84c;background-color:#000;}
+#dash .dash-background,#dashtodockContainer .dash-background {background-color:#000;border:2px solid #ff9900;border-radius:0;}
+#dash .app-well-app:hover .overview-icon,.app-well-app:hover .overview-icon {background-color:#382100;border:1px solid #ff9900;}
+.notification-banner,.message-list .message {background-color:#080808;border:1px solid #ff9900;color:#ffb84c;}
+.calendar-today,.calendar-day-base:selected {background-color:#ff9900;color:#000;}
